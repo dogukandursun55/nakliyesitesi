@@ -15,7 +15,7 @@ export async function login(prevState: any, formData: FormData) {
             maxAge: 60 * 60 * 24 * 7, // 1 week
             path: '/',
         });
-        return { success: true };
+        redirect('/admin/dashboard');
     }
 
     return { success: false, message: 'Hatalı kullanıcı adı veya şifre' };
