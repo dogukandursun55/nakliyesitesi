@@ -1,0 +1,29 @@
+{
+  "phone": "0555 555 55 55",
+  "whatsapp": "https://wa.me/905555555555",
+  "email": "info@evdenevenakliyat.com",
+  "address": "İstanbul, Türkiye",
+  "facebook": "https://facebook.com",
+  "instagram": "https://instagram.com",
+  "home": {
+    "heroImage": "/images/family_moving.png",
+    "processImage": "/images/packing.png"
+  },
+  "pages": {
+    "evdenEve": {
+      "title": "Evden Eve Nakliyat",
+      "description": "Mutlu Nakliyat olarak, ev taşıma sürecini sizin için bir yük olmaktan çıkarıyoruz.\nDeneyimli ekibimiz, modern ekipmanlarımız ve sigortalı taşımacılık anlayışımızla, eşyalarınızı eski evinizden alıp yeni yuvanıza güvenle yerleştiriyoruz.",
+      "image": "/images/packing.png"
+    },
+    "sehirlerArasi": {
+      "title": "Şehirler Arası Nakliyat",
+      "description": "Mutlu Nakliyat olarak, sadece şehir içinde değil, şehirler arası taşımacılıkta da lideriz.\nGeniş araç filomuz ve deneyimli şoförlerimizle, eşyalarınızı Türkiye'nin bir ucundan diğer ucuna güvenle taşıyoruz. Uzun yol taşımacılığı özel bir dikkat ve özen gerektirir.",
+      "image": "/images/intercity.png"
+    },
+    "kiralikAsansor": {
+      "title": "Kiralık Asansör Hizmeti",
+      "description": "Mutlu Nakliyat olarak, yüksek katlara eşya çıkarma ihtiyacınızda en son teknoloji asansör sistemlerimizle hizmetinizdeyiz.\nİster taşınma sırasında eşyalarınızı korumak için, ister inşaat ve tadilat işlerinizde malzeme çıkarmak için olsun, asansörlü taşıma sistemlerimiz işinizi hızlandırır ve güvenliği artırır.",
+      "image": "/images/elevator.png"
+    }
+  }
+}
